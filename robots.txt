@@ -11,4 +11,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://publish-website-6bdec8.netlify.app/sitemap.xml
+Sitemap: https://japaogranitos-previa.cqua-rime--rojeto.workers.dev/sitemap.xml
