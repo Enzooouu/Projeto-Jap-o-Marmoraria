@@ -9,7 +9,7 @@
 - Horário: segunda a sexta, das 8h às 17h45
 - Instagram: https://www.instagram.com/japaogranitosemarmores/
 - Google Maps: https://www.google.com/maps/search/?api=1&query=Jap%C3%A3o+Granitos+e+M%C3%A1rmores+Piracicaba
-- Site: https://japaogranitos-previa.cqua-rime--rojeto.workers.dev/
+- Site: https://japaogranitos-marmoraria.pages.dev/
 
 ## Serviços
 - Pias de cozinha e de área de serviço

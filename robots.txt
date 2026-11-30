@@ -11,4 +11,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://japaogranitos-previa.cqua-rime--rojeto.workers.dev/sitemap.xml
+Sitemap: https://japaogranitos-marmoraria.pages.dev/sitemap.xml
